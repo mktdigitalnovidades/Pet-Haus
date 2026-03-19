@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  
+  /* New Palette based on facade */
+  --color-brand-primary: #9C6D63; /* Terracotta/Brown - Primary Accent */
+  --color-brand-secondary: #A5B3C1; /* Blue-Gray - Secondary */
+  --color-brand-neutral: #A8A2A2; /* Neutral Gray */
+  --color-brand-dark: #898A8E; /* Dark Gray */
+  --color-brand-light: #F2EBE9; /* Very light terracotta tint for backgrounds */
+}
+
+:root {
+  --glass-bg: rgba(255, 255, 255, 0.85);
+  --glass-border: rgba(255, 255, 255, 0.6);
+  --glass-shadow: 0 8px 32px 0 rgba(156, 109, 99, 0.1);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #F9F9F9;
+  color: #4B5563;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  color: #5D5D5D; /* Darker gray for headings */
+}
+
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+
+.glass-button {
+  background: var(--color-brand-primary);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 15px rgba(156, 109, 99, 0.3);
+  transition: all 0.3s ease;
+}
+
+.glass-button:hover {
+  background: #8A5A50; /* Darker terracotta */
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(156, 109, 99, 0.4);
+}
